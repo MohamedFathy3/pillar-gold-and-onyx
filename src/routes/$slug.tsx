@@ -254,7 +254,7 @@ function ContactPage({ page }: { page: ReferencePage }) {
   const urls = [
     "https://www.facebook.com/THDcertifiedaccountant",
     "https://www.instagram.com/thdcertifiedaccountant/",
-    "https://www.tiktok.com/@thd_certifiedaccountant",
+    "https://www.tiktok.com/@thd_thdcertifiedaccounta",
     "https://wa.me/201118383747",
   ];
   return (

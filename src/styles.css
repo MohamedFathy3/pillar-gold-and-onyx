@@ -2484,18 +2484,18 @@
     z-index: 1;
   }
 
-  .pillar-about--reference .pillar-about__brandmark {
+  .pillar-about--reference .pillar-about__portrait {
     display: grid;
     min-height: 240px;
     place-items: center;
   }
 
-  .pillar-about--reference .pillar-about__brandmark img {
+  .pillar-about--reference .pillar-about__portrait img {
     display: block;
     width: min(370px, 92%);
     height: auto;
-    filter: brightness(0);
-    opacity: 0.94;
+    max-height: 430px;
+    object-fit: contain;
   }
 
   .pillar-about--reference .pillar-about__copy {
@@ -2647,11 +2647,11 @@
     padding: 22px 22px 32px;
   }
 
-  .pillar-about--reference .pillar-about__brandmark {
+  .pillar-about--reference .pillar-about__portrait {
     min-height: 150px;
   }
 
-  .pillar-about--reference .pillar-about__brandmark img {
+  .pillar-about--reference .pillar-about__portrait img {
     width: min(285px, 80%);
   }
 
@@ -2847,20 +2847,6 @@
     transform: rotate(-12deg);
     background: var(--pillar-gold);
     color: var(--pillar-white);
-  }
-  .thd-monogram {
-    display: grid;
-    width: min(300px, 60vw);
-    aspect-ratio: 1;
-    place-items: center;
-    border: 1px solid var(--pillar-gold);
-    outline: 1px solid var(--pillar-gold);
-    outline-offset: 12px;
-    color: var(--pillar-gold);
-    font-family: Inter, sans-serif;
-    font-size: clamp(44px, 7vw, 86px);
-    font-weight: 700;
-    letter-spacing: 0.12em;
   }
   .government-description {
     max-width: 520px;

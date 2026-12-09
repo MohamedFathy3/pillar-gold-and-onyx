@@ -2,6 +2,7 @@ import { useState } from "react";
 import { ArrowLeft, ChevronLeft, ChevronRight } from "lucide-react";
 import { featuredServiceImages, getPageBySlug } from "@/data/site";
 import { useSiteLanguage } from "@/lib/i18n";
+import aboutPortrait from "@/assets/pillar/23ewqrfsd.png";
 
 const serviceSlugs = [
   "financial-statements-preparation",
@@ -116,10 +117,8 @@ export function ReferenceAbout() {
       id="about"
       aria-labelledby="reference-about-title"
     >
-      <div className="pillar-about__brandmark">
-        <div className="thd-monogram" aria-hidden="true">
-          THD
-        </div>
+      <div className="pillar-about__portrait">
+        <img src={aboutPortrait} alt="THD Certified Accountant" loading="lazy" />
       </div>
       <div className="pillar-about__copy">
         <p className="section-kicker">{copy.aboutKicker}</p>

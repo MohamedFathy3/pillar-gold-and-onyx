@@ -23,7 +23,7 @@ const socials = [
     href: "https://www.instagram.com/thdcertifiedaccountant/",
     icon: Instagram,
   },
-  { label: "TikTok", href: "https://www.tiktok.com/@thd_certifiedaccountant", icon: Music2 },
+  { label: "TikTok", href: "https://www.tiktok.com/@thd_thdcertifiedaccounta", icon: Music2 },
   { label: "WhatsApp", href: "https://wa.me/201118383747", icon: MessageCircle },
 ];
 
